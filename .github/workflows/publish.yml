@@ -19,7 +19,7 @@ jobs:
       - name: Stage static site artifact
         run: |
           mkdir -p _site
-          cp index.html 404.html mina.html styles.css script.js mina.css mina.js .nojekyll _site/
+          cp index.html 404.html mina.html thesis.html styles.css script.js mina.css mina.js thesis.css thesis-i18n.js .nojekyll _site/
           cp -r assets _site/assets
 
       - name: Upload artifact

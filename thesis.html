@@ -239,6 +239,22 @@
           <p class="section-note" data-i18n="s1.note">Candidate components are frozen before held-out validation</p>
         </div>
 
+        <div class="term-grid" aria-label="Formal terminology definitions">
+          <article class="term-card">
+            <span class="term-label" data-i18n="term.c1.label">Intervention Unit · What Is a "Component"?</span>
+            <p class="term-text" data-i18n="term.c1.text">
+              Following the Transformer Circuits residual-stream decomposition (<i>r</i><sub><i>l</i></sub> = <i>r</i><sub><i>l</i>&minus;1</sub> + <i>a</i><sub><i>l</i></sub> + <i>m</i><sub><i>l</i></sub>), each component <i>u</i> = (<i>l</i>, <i>c</i>) with <i>c</i> &isin; {<code>attn_out</code>, <code>mlp_out</code>} denotes a sublayer's <strong>additive residual-stream update activation</strong> <i>h</i><sub><i>u</i></sub>(<i>x</i>) &isin; &Ropf;<sup><i>d</i></sup> at the final decision token, rather than model weights or the cumulative hidden state <i>r</i><sub><i>l</i></sub>(<i>x</i>).
+            </p>
+          </article>
+
+          <article class="term-card">
+            <span class="term-label" data-i18n="term.c2.label">Functional Label · "Evidence-to-Symbol Adjudicators"</span>
+            <p class="term-text" data-i18n="term.c2.text">
+              Formally, this functional label denotes a sparse mid-to-late subset of sublayer modules acting as <strong>readout-aligned causal mediators</strong>: they write upstream semantic evidence onto the low-rank answer-label unembedding subspace <i>V</i><sub>ans</sub> = span(<i>W</i><sub>U</sub>[A,B,C,D]), distinct from factual memory or a full circuit.
+            </p>
+          </article>
+        </div>
+
         <article class="diagram-card">
           <div class="diagram-head">
             <h3 class="diagram-title" data-i18n="fig2.title">7-Stage Protocol Guarding Against Post-Selection Bias</h3>
