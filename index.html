@@ -231,15 +231,15 @@
               type="button"
               data-lightbox-trigger
               data-full-src="assets/img/thesis_topk_curve.png"
-              data-alt="Line plot comparing top-k discovered attention head ablation drop against 20 random control repeats on Broad-480"
+              data-alt="Line plot comparing top-k discovered output component ablation drop against 20 random control repeats on Broad-480"
               data-title="Top-k Robustness on Broad-480"
-              data-caption="Knowledge-discovered top-k circuits (k = 1, 2, 4, 8, 16) consistently outperform random head selection, with 0 of 20 random repeats exceeding selected circuits at every k."
+              data-caption="Knowledge-discovered top-k output component groups (k = 1, 2, 4, 8, 16) consistently outperform random component selection, with 0 of 20 random repeats exceeding selected groups at every k."
             >
               <div class="figure-mat">
                 <img src="assets/img/thesis_topk_curve.png" alt="Top-k robustness curve on Broad-480" loading="lazy">
               </div>
               <span class="figure-card-title">Top-k Robustness on Broad-480</span>
-              <span class="figure-card-caption">Selected top-<i>k</i> circuits vs. 20 random control repeats across <i>k</i> &isin; {1, 2, 4, 8, 16}.</span>
+              <span class="figure-card-caption">Selected top-<i>k</i> component groups vs. 20 random control repeats across <i>k</i> &isin; {1, 2, 4, 8, 16}.</span>
             </button>
 
             <button
@@ -265,7 +265,7 @@
               data-full-src="assets/img/thesis_cross_scale.png"
               data-alt="Side-by-side bar charts showing knowledge-top8 ablation drop and recovery fraction for Qwen2.5-7B and 14B across five benchmarks"
               data-title="Large-Scale Validation Across Qwen2.5 Model Scales"
-              data-caption="Top-8 evidence-to-symbol circuits reproduce strong mean margin drop and ~0.80–0.90 recovery fractions across MMLU Broad, ARC 296, OpenBookQA, CommonsenseQA, and MMLU-Pro non-math for both 7B and 14B models."
+              data-caption="Independently discovered top-8 evidence-to-symbol component groups (7B and 14B never reuse each other's rankings) reproduce strong mean margin drop and ~0.80–0.90 recovery fractions across MMLU Broad, ARC 296, OpenBookQA, CommonsenseQA, and MMLU-Pro non-math for both 7B and 14B models."
             >
               <div class="figure-mat">
                 <img src="assets/img/thesis_cross_scale.png" alt="Large-scale validation across Qwen2.5 7B and 14B benchmarks" loading="lazy">

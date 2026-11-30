@@ -1,5 +1,65 @@
 /* Thesis Walkthrough Page — Extends styles.css palette & typography */
 
+/* Language Toggle Pill */
+.lang-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 36px;
+  padding: 0 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--ink-muted);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: border-color 0.16s ease, color 0.16s ease, background-color 0.16s ease;
+}
+
+.lang-toggle:hover {
+  border-color: var(--accent);
+  color: var(--ink);
+}
+
+.lang-opt {
+  padding: 2px 5px;
+  border-radius: 999px;
+  transition: background-color 0.16s ease, color 0.16s ease;
+}
+
+.lang-opt.is-active {
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.lang-sep {
+  color: var(--border-strong);
+  font-size: 0.75rem;
+}
+
+/* Chinese Typography Polish */
+[data-lang="zh"] body {
+  font-family: var(--font-sans), "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+}
+
+[data-lang="zh"] .thesis-title {
+  font-family: var(--font-serif), "PingFang SC", "Noto Serif SC", "Microsoft YaHei", sans-serif;
+  max-width: 28ch;
+  line-height: 1.28;
+}
+
+[data-lang="zh"] .item-copy,
+[data-lang="zh"] .rq-text,
+[data-lang="zh"] .math-note,
+[data-lang="zh"] .diagram-caption {
+  line-height: 1.7;
+}
+
 .thesis-hero {
   padding: 46px 0 34px;
   border-bottom: 1px solid var(--border);
@@ -480,6 +540,164 @@
   line-height: 1.5;
 }
 
+/* Component Structure: Depth Scatter + Top-8 Selectivity Bars */
+.comp-card {
+  margin-top: 22px;
+}
+
+.comp-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.comp-grid .figure-card {
+  height: 100%;
+}
+
+.rank-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+
+.rank-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 14px;
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+}
+
+.rank-legend-keys {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.rank-key {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--ink);
+}
+
+.rank-swatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  display: inline-block;
+}
+
+.rank-swatch-attn {
+  background: var(--accent);
+}
+
+.rank-swatch-mlp {
+  background: var(--warm-ink);
+}
+
+.rank-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.rank-group {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--bg);
+  padding: 12px 14px;
+  min-width: 0;
+}
+
+.rank-group-head {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-bottom: 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+.rank-group-title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.rank-group-meta {
+  font-family: var(--font-mono);
+  font-size: 0.71rem;
+  color: var(--ink-subtle);
+}
+
+.rank-list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.rank-row {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.rank-row-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.77rem;
+}
+
+.rank-comp {
+  font-family: var(--font-mono);
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.rank-score {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--ink-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.rank-track {
+  width: 100%;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.rank-fill-attn {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--accent);
+}
+
+.rank-fill-mlp {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--warm-ink);
+}
+
 /* Boundary Cards */
 .boundary-grid {
   display: grid;
@@ -542,6 +760,10 @@
     grid-template-columns: 1fr;
   }
 
+  .comp-grid {
+    grid-template-columns: 1fr;
+  }
+
   .boundary-grid {
     grid-template-columns: 1fr;
   }
@@ -554,6 +776,10 @@
 
   .diagram-card {
     padding: 16px;
+  }
+
+  .rank-pair {
+    grid-template-columns: 1fr;
   }
 
   .boundary-card {

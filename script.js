@@ -122,10 +122,11 @@
 
   function openLightbox(trigger) {
     if (!lightbox || !lightboxImg) return;
+    var isZh = root.getAttribute('data-lang') === 'zh';
     var src = trigger.getAttribute('data-full-src') || '';
-    var alt = trigger.getAttribute('data-alt') || '';
-    var title = trigger.getAttribute('data-title') || '';
-    var caption = trigger.getAttribute('data-caption') || '';
+    var alt = (isZh && trigger.getAttribute('data-alt-zh')) || trigger.getAttribute('data-alt') || '';
+    var title = (isZh && trigger.getAttribute('data-title-zh')) || trigger.getAttribute('data-title') || '';
+    var caption = (isZh && trigger.getAttribute('data-caption-zh')) || trigger.getAttribute('data-caption') || '';
 
     lastFocusedElement = document.activeElement;
     lightboxImg.src = src;
