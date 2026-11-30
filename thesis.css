@@ -1,0 +1,562 @@
+/* Thesis Walkthrough Page — Extends styles.css palette & typography */
+
+.thesis-hero {
+  padding: 46px 0 34px;
+  border-bottom: 1px solid var(--border);
+}
+
+.back-crumb {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 18px;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--ink-muted);
+  padding: 5px 11px 5px 9px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.back-crumb:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.thesis-title {
+  margin: 0 0 12px;
+  font-family: var(--font-serif);
+  font-size: clamp(1.9rem, 3.6vw, 2.7rem);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  max-width: 24ch;
+}
+
+.thesis-meta-line {
+  margin: 0 0 20px;
+  font-size: 0.96rem;
+  color: var(--ink-muted);
+  line-height: 1.6;
+}
+
+.thesis-meta-line strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.rq-callout {
+  padding: 16px 20px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  background: var(--accent-soft);
+  margin: 0 0 20px;
+}
+
+.rq-label {
+  display: block;
+  margin-bottom: 5px;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.rq-text {
+  margin: 0;
+  font-size: 0.98rem;
+  line-height: 1.65;
+  color: var(--ink);
+}
+
+.jump-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 22px;
+}
+
+.jump-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  font-family: var(--font-mono);
+  font-size: 0.77rem;
+  color: var(--ink-muted);
+}
+
+.jump-pill:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
+/* Scientific SVG Diagram Cards */
+.diagram-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 20px 22px 18px;
+  box-shadow: var(--shadow-sm);
+  min-width: 0;
+}
+
+.diagram-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 16px;
+  margin-bottom: 14px;
+}
+
+.diagram-title {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.diagram-tag {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--accent);
+  background: var(--accent-soft);
+  padding: 2px 9px;
+  border-radius: 999px;
+}
+
+.diagram-canvas {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background: var(--bg);
+  padding: 12px;
+}
+
+.diagram-canvas svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.diagram-svg-wide {
+  min-width: 720px;
+}
+
+.diagram-svg-geo {
+  min-width: 340px;
+}
+
+.diagram-caption {
+  margin: 12px 0 0;
+  font-size: 0.85rem;
+  line-height: 1.55;
+  color: var(--ink-subtle);
+}
+
+/* Inline SVG Theme Tokens */
+.svg-panel {
+  fill: var(--surface);
+  stroke: var(--border-strong);
+  stroke-width: 1.25;
+}
+
+.svg-panel-alt {
+  fill: var(--surface-alt);
+  stroke: var(--border-strong);
+  stroke-width: 1.25;
+}
+
+.svg-panel-accent {
+  fill: var(--accent-soft);
+  stroke: var(--accent);
+  stroke-width: 1.6;
+}
+
+.svg-panel-warm {
+  fill: var(--warm-soft);
+  stroke: var(--warm-ink);
+  stroke-width: 1.3;
+}
+
+.svg-plane {
+  fill: var(--accent-soft);
+  stroke: var(--accent);
+  stroke-width: 1.5;
+}
+
+.svg-ink {
+  fill: var(--ink);
+  font-family: var(--font-sans);
+}
+
+.svg-serif {
+  fill: var(--ink);
+  font-family: var(--font-serif);
+}
+
+.svg-muted {
+  fill: var(--ink-muted);
+  font-family: var(--font-sans);
+}
+
+.svg-subtle {
+  fill: var(--ink-subtle);
+  font-family: var(--font-sans);
+}
+
+.svg-mono {
+  fill: var(--ink);
+  font-family: var(--font-mono);
+}
+
+.svg-accent-text {
+  fill: var(--accent);
+  font-family: var(--font-sans);
+}
+
+.svg-warm-text {
+  fill: var(--warm-ink);
+  font-family: var(--font-sans);
+}
+
+.svg-arrow {
+  stroke: var(--ink-muted);
+  stroke-width: 1.6;
+  fill: none;
+}
+
+.svg-arrow-accent {
+  stroke: var(--accent);
+  stroke-width: 2.1;
+  fill: none;
+}
+
+.svg-arrow-warm {
+  stroke: var(--warm-ink);
+  stroke-width: 2;
+  fill: none;
+}
+
+.svg-dashed {
+  stroke: var(--border-strong);
+  stroke-width: 1.4;
+  stroke-dasharray: 5 4;
+  fill: none;
+}
+
+.svg-dashed-accent {
+  stroke: var(--accent);
+  stroke-width: 1.4;
+  stroke-dasharray: 5 4;
+  fill: none;
+}
+
+/* Mathematical Formulation Cards */
+.math-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.math-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.math-step {
+  display: inline-block;
+  margin-bottom: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.math-title {
+  margin: 0 0 12px;
+  font-family: var(--font-serif);
+  font-size: 1.12rem;
+  font-weight: 500;
+  color: var(--ink);
+  line-height: 1.3;
+}
+
+.eq-block {
+  padding: 10px 11px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  line-height: 1.65;
+  color: var(--ink);
+  overflow-x: auto;
+  margin-bottom: 12px;
+}
+
+.eq-block .eq-var {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 0.95rem;
+}
+
+.math-note {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.55;
+  color: var(--ink-muted);
+}
+
+.math-note code {
+  white-space: nowrap;
+}
+
+/* Geometry Split Layout */
+.geo-grid {
+  display: grid;
+  grid-template-columns: 1.06fr 0.94fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.geo-grid > .diagram-card,
+.geo-grid > .card {
+  margin-top: 0;
+  min-width: 0;
+}
+
+/* Decomposition Visual Bars */
+.decomp-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.decomp-row {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.decomp-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 10px;
+  font-size: 0.86rem;
+}
+
+.decomp-name {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.decomp-val {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.decomp-track {
+  width: 100%;
+  height: 9px;
+  border-radius: 999px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.decomp-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--ink-subtle);
+}
+
+.decomp-fill-accent {
+  background: var(--accent);
+}
+
+.decomp-fill-warm {
+  background: var(--warm-ink);
+}
+
+.decomp-sub {
+  margin: 0;
+  font-size: 0.77rem;
+  color: var(--ink-subtle);
+}
+
+/* Scientific Booktabs Table */
+.data-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 18px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.81rem;
+  text-align: left;
+  font-variant-numeric: tabular-nums;
+}
+
+.data-table thead th {
+  padding: 10px 10px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.3;
+  color: var(--ink-muted);
+  background: var(--surface-alt);
+  border-bottom: 1.5px solid var(--border-strong);
+  vertical-align: bottom;
+}
+
+.data-table tbody td {
+  padding: 9px 10px;
+  border-bottom: 1px solid var(--border);
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+
+.data-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.data-table tbody td.num {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+}
+
+.data-table tbody td.strong-num {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.data-table tbody td.row-label {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.table-note {
+  margin: 10px 4px 0;
+  font-size: 0.8rem;
+  color: var(--ink-subtle);
+  line-height: 1.5;
+}
+
+/* Boundary Cards */
+.boundary-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.boundary-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 22px 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+.boundary-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.boundary-title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.14rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.status-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 0.71rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.status-tag-accent {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.status-tag-warm {
+  background: var(--warm-soft);
+  color: var(--warm-ink);
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 900px) {
+  .math-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .geo-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .boundary-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .thesis-hero {
+    padding: 32px 0 26px;
+  }
+
+  .diagram-card {
+    padding: 16px;
+  }
+
+  .boundary-card {
+    padding: 18px;
+  }
+}

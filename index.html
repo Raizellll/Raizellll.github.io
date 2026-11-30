@@ -104,7 +104,7 @@
                 I am an incoming graduate student in the <strong>M.S. in Data Science</strong> program at Boston University (starting January 2027), after completing my B.S. in Computer Science and Technology at Fudan University. My research and engineering work centers on <strong>Interpretable Machine Learning</strong>, <strong>Representation Analysis</strong>, and <strong>ML Systems</strong>.
               </p>
               <p>
-                In my undergraduate thesis with Prof. Yixin Cao in the Alex Reasoning Group at Fudan University, I combined activation patching, directional projection ablation, and linear probing to isolate late-layer attention circuits governing LLM multiple-choice adjudication. Earlier, as a visiting student in EECS at the University of Michigan advised by Prof. Robert P. Dick, I studied modularity and parameter reuse in fine-tuned Transformers. Alongside research, I work full-time as an <strong>AI R&amp;D Engineer</strong> in the EYCai department at Ernst &amp; Young (EY), building enterprise LLM platform workflows and deploying cloud AI capabilities.
+                In my undergraduate thesis with Prof. Yixin Cao in the Alex Reasoning Group at Fudan University, I combined mean ablation, directional subspace projection ablation, and random-component controls to isolate mid-to-late Transformer output components governing LLM multiple-choice adjudication. Earlier, as a visiting student in EECS at the University of Michigan advised by Prof. Robert P. Dick, I studied modularity and parameter reuse in fine-tuned Transformers. Alongside research, I work full-time as an <strong>AI R&amp;D Engineer</strong> in the EYCai department at Ernst &amp; Young (EY), building enterprise LLM platform workflows and deploying cloud AI capabilities.
               </p>
             </div>
 
@@ -188,10 +188,10 @@
           <p class="item-meta">Undergraduate Researcher (B.S. Thesis) · Alex Reasoning Group, Fudan University · Advisor: Prof. Yixin Cao</p>
 
           <p class="item-copy">
-            Combined activation patching, low-rank projection ablation (<i>h</i>&prime; = <i>h</i> &minus; <i>QQ</i><sup>T</sup><i>h</i>), linear probing, and bootstrap confidence intervals across <strong>Qwen2.5-7B-Instruct</strong> and <strong>Qwen2.5-14B-Instruct</strong> on MMLU, ARC, OpenBookQA, CommonsenseQA, and MMLU-Pro.
+            Combined mean ablation, low-rank subspace projection ablation (<i>h</i>&prime; = <i>h</i> &minus; <i>QQ</i><sup>T</sup><i>h</i>), and bootstrap confidence intervals across <strong>Qwen2.5-7B-Instruct</strong> and <strong>Qwen2.5-14B-Instruct</strong> on MMLU, ARC, OpenBookQA, CommonsenseQA, and MMLU-Pro.
           </p>
           <p class="item-copy">
-            Identified a reproducible group of late-layer attention heads acting as shared evidence-to-symbol adjudicators across tasks (zero of 100 random-head controls exceeded selected top-8 circuits across all six core model–dataset settings). Decomposing <code>L24 attn_out</code> showed orthogonal removal of the shared answer subspace recovers <strong>47.5%</strong> (1.636 / 3.444) of full ablation drop with per-example correlation <strong>Pearson <i>r</i> = 0.833</strong> (Spearman <i>&rho;</i> = 0.785), whereas random vocabulary directions yield near-zero shifts (&minus;0.009 / 0.003). Robustness was verified under TNEWS topic classification, forced-label accuracy checks (0.942), and sequence-cloze comparisons (4.9724 vs. 1.1175 &plusmn; 2.9002).
+            Identified a reproducible group of mid-to-late Transformer output components (<code>attn_out</code> &amp; <code>mlp_out</code>) acting as shared evidence-to-symbol adjudicators across tasks (zero of 100 random-component controls exceeded selected top-8 groups across all six core model–dataset settings). Decomposing <code>L24 attn_out</code> showed orthogonal removal of the shared answer subspace recovers <strong>47.5%</strong> (1.636 / 3.444) of full ablation drop with per-example correlation <strong>Pearson <i>r</i> = 0.833</strong> (Spearman <i>&rho;</i> = 0.785), whereas random vocabulary directions yield near-zero shifts (&minus;0.009 / 0.003). Robustness was verified under TNEWS topic classification, forced-label accuracy checks (0.942), and sequence-cloze comparisons (4.9724 vs. 1.1175 &plusmn; 2.9002).
           </p>
 
           <div class="metrics-grid" aria-label="Key experimental results">
@@ -211,6 +211,13 @@
               <span class="metric-value">7B &amp; 14B</span>
               <span class="metric-label">Cross-scale replication across 5 reasoning benchmarks</span>
             </div>
+          </div>
+
+          <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 6px;">
+            <a class="btn btn-primary" href="thesis.html">
+              <span>Explore Full Thesis Walkthrough &amp; Diagrams</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
           </div>
 
           <div class="gallery-header">

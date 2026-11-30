@@ -185,11 +185,11 @@
     }
   });
 
-  var sectionIds = ['about', 'research', 'experience', 'projects', 'contact'];
   var navLinks = document.querySelectorAll('.nav-links a[href^="#"]');
-  var sections = sectionIds
-    .map(function (id) {
-      return document.getElementById(id);
+  var sections = Array.prototype.map
+    .call(navLinks, function (link) {
+      var targetId = (link.getAttribute('href') || '').slice(1);
+      return targetId ? document.getElementById(targetId) : null;
     })
     .filter(Boolean);
 
